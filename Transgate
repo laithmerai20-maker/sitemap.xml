@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- الصفحات المهمة -->
+  <url>
+    <loc>https://www.transgate.page/p/about-us.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/services.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/blog.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- الصفحات الأخرى -->
+  <url>
+    <loc>https://www.transgate.page/p/portfolio.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/contact-us.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/certification.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/privacy-policy.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/terms-of-use.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/services-policy.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.transgate.page/p/faq.html</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- روابط الشبكات الاجتماعية -->
+  <url>
+    <loc>https://www.linkedin.com/company/transgate-group/</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.facebook.com/profile.php?id=61581298615025</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.instagram.com/transgate_group/</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://wa.me/962781399098</loc>
+    <lastmod>2025-09-28T12:15:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>
